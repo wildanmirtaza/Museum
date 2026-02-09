@@ -1,0 +1,59 @@
+/* Pengunjung Hari Ini - Styles */
+
+.date-info-card {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    border-radius: 12px;
+    padding: 1.5rem;
+    color: white;
+    box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+}
+
+.category-card {
+    transition: all 0.3s ease;
+    border-width: 2px;
+}
+
+.category-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.category-badge {
+    display: inline-block;
+    padding: 0.375rem 0.75rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+.flash-update {
+    animation: flashAnimation 0.5s ease;
+}
+
+@keyframes flashAnimation {
+    0%,
+    100% {
+        background-color: transparent;
+    }
+    50% {
+        background-color: #dbeafe;
+    }
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f3f4f6;
+}
+
+/* Mobile responsive table scroll */
+@media (max-width: 768px) {
+    .table-responsive {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        display: block;
+        width: 100%;
+    }
+
+    .table {
+        min-width: 800px;
+    }
+}
